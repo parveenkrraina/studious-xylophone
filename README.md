@@ -61,6 +61,24 @@ Finally, verify the new endpoint is working by trying it out by going to the `/d
 
 
 
+## How to run the project
+
+1. Create and activate a virtual environment (optional but recommended):
+   ```sh
+   python -m venv .venv
+   source .venv/bin/activate
+   ```
+2. Install dependencies:
+   ```sh
+   pip install -r requirements.txt
+   ```
+3. Start the API with Uvicorn:
+   ```sh
+   uvicorn main:app --reload
+   ```
+4. Open the interactive docs at http://localhost:8000/docs
+
+
 # Legal Notices
 
 Microsoft and any contributors grant you a license to the Microsoft documentation and other content
